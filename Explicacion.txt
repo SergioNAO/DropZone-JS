@@ -1,0 +1,14 @@
+Se realizo un ejercicio con DropZone en JavaScrip.
+
+En este ejercicio se realizo el almacenamiento de las imagenes que se suben en una base de datos asi como su organizacion en carpetas individuales
+De igual manera se les asigno un nombre a las imagenes y un id relacional
+
+Se realizo que cuando arrastras las imagenes al Dropzone se almacenen en un arrya y si borras una imagen de Dropzone se actualiza
+y se quita del array, de igual manera al guardar un dato se limpia el DropZone asi como el nombre limpiando los campos
+para el proximo elemento que se quiera guardar
+
+Se usaron lenguajes como 
+-PHP
+-JavaScrip
+-Ajax
+-Boostrap
